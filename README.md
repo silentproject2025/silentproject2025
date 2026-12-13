@@ -158,8 +158,8 @@ ESP32-S3, ILI9341 with resistive touch, MPU6050, SD card over SDIO 1-bit. More t
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silentproject2025/silentproject2025/output/github-snake-dark.svg">
-  <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/silentproject2025/silentproject2025/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silentproject2025/silentproject2025/output/github-snake-dark.svg?v=2">
+  <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/silentproject2025/silentproject2025/output/github-snake.svg?v=2">
 </picture>
 
 <img src="assets/divider.svg" alt="" width="100%" />
