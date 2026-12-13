@@ -1,24 +1,20 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="SanzX · embedded systems and firmware" width="100%" />
+<img src="assets/hero.svg" alt="silent project · embedded systems and firmware" width="100%" />
 
 <br>
 
-[![about](https://img.shields.io/badge/about-21262d?style=flat-square&labelColor=21262d&color=21262d)](#about)
-[![projects](https://img.shields.io/badge/projects-21262d?style=flat-square&labelColor=21262d&color=21262d)](#projects)
-[![stack](https://img.shields.io/badge/stack-21262d?style=flat-square&labelColor=21262d&color=21262d)](#stack)
-[![stats](https://img.shields.io/badge/stats-21262d?style=flat-square&labelColor=21262d&color=21262d)](#stats)
-[![contact](https://img.shields.io/badge/contact-f0a020?style=flat-square&labelColor=f0a020&color=f0a020)](#contact)
+[![about](https://img.shields.io/badge/about-0f1114?style=flat-square&labelColor=0f1114&color=0f1114)](#about)
+[![projects](https://img.shields.io/badge/projects-0f1114?style=flat-square&labelColor=0f1114&color=0f1114)](#projects)
+[![stack](https://img.shields.io/badge/stack-0f1114?style=flat-square&labelColor=0f1114&color=0f1114)](#stack)
+[![stats](https://img.shields.io/badge/stats-0f1114?style=flat-square&labelColor=0f1114&color=0f1114)](#stats)
+[![contact](https://img.shields.io/badge/contact-3be8b0?style=flat-square&labelColor=3be8b0&color=3be8b0)](#contact)
 
-<br>
-
-![focus](https://img.shields.io/badge/focus-embedded%20%C2%B7%20firmware%20%C2%B7%20IoT-f0a020?style=flat-square&labelColor=21262d)
-![status](https://img.shields.io/badge/status-high%20school%20student-f0a020?style=flat-square&labelColor=21262d)
-![next](https://img.shields.io/badge/next-PENS%20Surabaya-f0a020?style=flat-square&labelColor=21262d)
+![focus](https://img.shields.io/badge/focus-embedded%20%C2%B7%20firmware%20%C2%B7%20IoT-3be8b0?style=flat-square&labelColor=0f1114)
+![status](https://img.shields.io/badge/status-high%20school%20student-3be8b0?style=flat-square&labelColor=0f1114)
+![next](https://img.shields.io/badge/next-PENS%20Surabaya-3be8b0?style=flat-square&labelColor=0f1114)
 
 </div>
-
-<img src="assets/boot.svg" alt="boot log" width="100%" />
 
 ## About
 
@@ -49,14 +45,25 @@ No bootcamp, no course. Everything I know came from datasheets, forum threads at
 
 ## Projects
 
-Each one built on what the previous one taught me. Click a project to open its details.
+Six devices, each one built on what the one before taught me.
 
-<img src="assets/timeline.svg" alt="G-BOX, AI-Pocket, Media Hub, SANZXCAM, RYNE Engine, Accretion Phone" width="100%" />
+<table>
+<tr>
+<td width="33%"><img src="assets/card-1.svg" alt="G-BOX" width="100%" /></td>
+<td width="33%"><img src="assets/card-2.svg" alt="AI-Pocket" width="100%" /></td>
+<td width="33%"><img src="assets/card-3.svg" alt="Media Hub" width="100%" /></td>
+</tr>
+<tr>
+<td width="33%"><img src="assets/card-4.svg" alt="SANZXCAM" width="100%" /></td>
+<td width="33%"><img src="assets/card-5.svg" alt="RYNE Engine" width="100%" /></td>
+<td width="33%"><img src="assets/card-6.svg" alt="Accretion Phone" width="100%" /></td>
+</tr>
+</table>
 
-<br>
+Open a project below for the details.
 
 <details>
-<summary><b>01 · G-BOX</b> &nbsp;<sub>ESP32 · game loop, framebuffer, 2D physics</sub></summary>
+<summary><b>01 · G-BOX</b></summary>
 <br>
 
 ESP32 with a 128×64 SSD1306 OLED over I2C. My first handheld console, with Flappy Bird, Space Invaders and Asteroids.
@@ -66,7 +73,7 @@ Built the game loop from scratch, pushed pixels by hand into a monochrome buffer
 </details>
 
 <details>
-<summary><b>02 · ESP32-C3 Ultra Edition / AI-Pocket v1.0</b> &nbsp;<sub>ESP32-C3 · power, mesh, Gemini</sub></summary>
+<summary><b>02 · ESP32-C3 Ultra Edition / AI-Pocket v1.0</b></summary>
 <br>
 
 ESP32-C3 SuperMini with a 128×64 OLED. My first real step into networking and power efficiency.
@@ -78,7 +85,7 @@ ESP32-C3 SuperMini with a 128×64 OLED. My first real step into networking and p
 </details>
 
 <details>
-<summary><b>03 · ESP32-S3 Media Hub v9.1</b> &nbsp;<sub>ESP32-S3 · color display, DMA video, web APIs</sub></summary>
+<summary><b>03 · ESP32-S3 Media Hub v9.1</b></summary>
 <br>
 
 ESP32-S3 N16R8 with a 320×170 ST7789 TFT. First time with a color display and real web data.
@@ -90,7 +97,7 @@ ESP32-S3 N16R8 with a 320×170 ST7789 TFT. First time with a color display and r
 </details>
 
 <details>
-<summary><b>04 · SANZXCAM v6.1</b> &nbsp;<sub>ESP32-S3 · camera, sensor fusion, stabilization</sub></summary>
+<summary><b>04 · SANZXCAM v6.1</b></summary>
 <br>
 
 ESP32-S3, 16-bit DVP camera, MPU6050, ILI9341. Terminal-style camera UI.
@@ -104,7 +111,7 @@ ESP32-S3, 16-bit DVP camera, MPU6050, ILI9341. Terminal-style camera UI.
 </details>
 
 <details>
-<summary><b>05 · RYNE Engine v1.4.0</b> &nbsp;<sub>ESP32-WROVER · on-device learning, A2DP</sub></summary>
+<summary><b>05 · RYNE Engine v1.4.0</b></summary>
 <br>
 
 ESP32-WROVER, SSD1306 OLED, Bluetooth A2DP source. My first project with machine learning running locally.
@@ -116,7 +123,7 @@ ESP32-WROVER, SSD1306 OLED, Bluetooth A2DP source. My first project with machine
 </details>
 
 <details>
-<summary><b>06 · Accretion Phone, running nyx OS v84</b> &nbsp;<sub>ESP32-S3 · everything above, as one system</sub></summary>
+<summary><b>06 · Accretion Phone, running nyx OS v84</b></summary>
 <br>
 
 ESP32-S3, ILI9341 with resistive touch, MPU6050, SD card over SDIO 1-bit. More than 13,000 lines, 26 built-in apps, no real OS underneath.
@@ -133,27 +140,7 @@ ESP32-S3, ILI9341 with resistive touch, MPU6050, SD card over SDIO 1-bit. More t
 
 ## Stack
 
-<details open>
-<summary><b>Languages and libraries</b></summary>
-<br>
-
-| | |
-|---|---|
-| **Languages** | C++, C, Python |
-| **Libraries** | Arduino Core, FreeRTOS, LovyanGFX, JPEGDEC, ArduinoJson |
-
-</details>
-
-<details>
-<summary><b>Hardware and services</b></summary>
-<br>
-
-| | |
-|---|---|
-| **Hardware** | ESP32 / C3 / S3 / WROVER, SSD1306, ST7789, ILI9341, MPU6050, INMP441, OPI PSRAM |
-| **Services** | Gemini API, Groq API, ESP-NOW, Git and GitHub |
-
-</details>
+<img src="assets/ticker.svg" alt="C++, C, Python, Arduino Core, FreeRTOS, LovyanGFX, JPEGDEC, ArduinoJson, ESP-NOW, Gemini API, Groq API, ESP32, ESP32-C3, ESP32-S3, ESP32-WROVER, SSD1306, ST7789, ILI9341, MPU6050, INMP441, OPI PSRAM" width="100%" />
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
@@ -161,12 +148,12 @@ ESP32-S3, ILI9341 with resistive touch, MPU6050, SD card over SDIO 1-bit. More t
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=silentproject2025&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=f0a020&icon_color=f0a020&text_color=c9d1d9">
-    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=silentproject2025&show_icons=true&hide_border=true&count_private=true&title_color=b07410&icon_color=b07410&text_color=24292f">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=silentproject2025&show_icons=true&hide_border=true&count_private=true&bg_color=0a0b0d&title_color=3be8b0&icon_color=3be8b0&text_color=c9d1d9">
+    <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=silentproject2025&show_icons=true&hide_border=true&count_private=true&title_color=0e8f6a&icon_color=0e8f6a&text_color=24292f">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=silentproject2025&layout=compact&hide_border=true&bg_color=0d1117&title_color=f0a020&text_color=c9d1d9">
-    <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silentproject2025&layout=compact&hide_border=true&title_color=b07410&text_color=24292f">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=silentproject2025&layout=compact&hide_border=true&bg_color=0a0b0d&title_color=3be8b0&text_color=c9d1d9">
+    <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silentproject2025&layout=compact&hide_border=true&title_color=0e8f6a&text_color=24292f">
   </picture>
 </p>
 
@@ -179,5 +166,5 @@ ESP32-S3, ILI9341 with resistive touch, MPU6050, SD card over SDIO 1-bit. More t
 
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-silentproject2025-21262d?style=flat-square&logo=github&logoColor=white)](https://github.com/silentproject2025)
-[![Instagram](https://img.shields.io/badge/Instagram-@sanzx__project.id-21262d?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/sanzx_project.id)
+[![GitHub](https://img.shields.io/badge/GitHub-silentproject2025-0f1114?style=flat-square&logo=github&logoColor=white)](https://github.com/silentproject2025)
+[![Instagram](https://img.shields.io/badge/Instagram-@sanzx__project.id-0f1114?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/sanzx_project.id)
